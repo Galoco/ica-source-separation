@@ -49,5 +49,5 @@ The draft script can be requested by email: **gcofone@fi.uba.ar**. The stems and
 
 ## References
 
-- A. Hyvärinen, *Fast and Robust Fixed-Point Algorithms for Independent Component Analysis*, IEEE Trans. Neural Networks, 1999.
+- A. Hyvärinen, *Fast and Robust Fixed-Point Algorithms for Independent Component Analysis*, IEEE Trans. Neural Networks, 10(3):626–634, 1999. [doi:10.1109/72.761722](https://doi.org/10.1109/72.761722)
 - The FastICA MATLAB package, <https://research.ics.aalto.fi/ica/fastica/>.
