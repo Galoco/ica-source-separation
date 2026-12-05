@@ -51,3 +51,7 @@ The draft script can be requested by email: **gcofone@fi.uba.ar**. The stems and
 
 - A. Hyvärinen, *Fast and Robust Fixed-Point Algorithms for Independent Component Analysis*, IEEE Trans. Neural Networks, 10(3):626–634, 1999. [doi:10.1109/72.761722](https://doi.org/10.1109/72.761722)
 - The FastICA MATLAB package, <https://research.ics.aalto.fi/ica/fastica/>.
+
+## About this repository
+
+Claude (Anthropic's AI assistant) may appear in this repository's contributor list because it was used in 2026 to organize the files and prepare them for GitHub. The project work itself was done by the authors listed above.
